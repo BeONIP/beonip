@@ -37,6 +37,7 @@
 
 ## 칼럼
 
+- [내가 먼저 팔던 제품인데, 쿠팡 디자인권 침해 신고로 판매가 중단됐다면?](https://beonip.com/coupang-design-infringement.html) — 오픈마켓 디자인권 침해 신고 소명, 디자인일부심사등록 이의신청(디자인보호법 제68조), 자유실시디자인, 선사용에 따른 통상실시권(제100조)
 - [AI를 적용했는데, 우리 서비스도 특허가 될까요?](https://beonip.com/ai-service-patent.html) — AI 발명의 성립성·기재요건, 학습데이터 개시 범위, 발명자 적격
 - [화장품·건강기능식품 특허, 우리 제품의 어떤 부분을 출원할 수 있을까요?](https://beonip.com/cosmetic-supplement-patent.html)
 - [ODM 제품인데도 우리 회사 특허를 만들 수 있을까요?](https://beonip.com/odm-product-patent.html)
