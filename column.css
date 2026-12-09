@@ -422,3 +422,34 @@ tbody td:first-child {
     table { font-size: 13px; }
     tbody td:first-child { white-space: normal; }
   }
+
+/* ======================================================
+   분야별 페이지 공통 — ol.checklist, p.src
+   ====================================================== */
+
+ol.checklist {
+  counter-reset: ck;
+  list-style: none;
+  padding-left: 0;
+}
+ol.checklist li {
+  position: relative;
+  padding-left: 34px;
+  margin: 14px 0;
+}
+ol.checklist li::before {
+  counter-increment: ck;
+  content: counter(ck, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 2px;
+  font-family: var(--mont);
+  font-weight: 700;
+  font-size: 12.5px;
+  color: var(--accent);
+}
+p.src {
+  font-size: 13.5px;
+  opacity: .62;
+  line-height: 1.75;
+}
