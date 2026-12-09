@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 특허 전문 변리사 | AI · LLM 특허 출원의 쟁점과 비용 — 비온 특허법률사무소</title>
+<meta name="description" content="AI 특허 전문 변리사가 AI·LLM 발명의 성립성과 기재요건, 학습데이터 개시 범위, 발명자 적격, 공개 후 출원(특허법 제30조), 관납료까지 법령과 판결을 근거로 정리했습니다. 비온 특허법률사무소.">
+<link rel="canonical" href="https://beonip.com/ai-patent.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="비온 특허법률사무소">
+<meta property="og:title" content="AI 특허 전문 변리사 | AI · LLM 특허 출원의 쟁점과 비용">
+<meta property="og:description" content="AI·LLM 발명의 성립성과 기재요건, 학습데이터 개시 범위, 발명자 적격, 공개 후 출원, 관납료를 법령과 판결 근거로 정리했습니다.">
+<meta property="og:url" content="https://beonip.com/ai-patent.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://beonip.com/park-hyeonseo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Noto+Serif+KR:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="/column.css">
+<style>
+table.fee{width:100%;border-collapse:collapse;margin:22px 0;font-size:15px}
+table.fee th,table.fee td{border-bottom:1px solid rgba(37,29,13,.14);padding:11px 8px;text-align:left;vertical-align:top}
+table.fee th{font-family:var(--mont);font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;opacity:.6;font-weight:700}
+table.fee td:last-child{white-space:normal}
+p.src{font-size:13.5px;opacity:.62;line-height:1.7;margin-top:-8px}
+ol.checklist{counter-reset:ck;list-style:none;padding-left:0}
+ol.checklist li{position:relative;padding-left:34px;margin:14px 0}
+ol.checklist li::before{counter-increment:ck;content:counter(ck,decimal-leading-zero);position:absolute;left:0;top:2px;font-family:var(--mont);font-weight:700;font-size:12.5px;color:var(--accent)}
+.faq h3{margin-top:26px}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["WebPage", "FAQPage"],
+      "@id": "https://beonip.com/ai-patent.html#webpage",
+      "url": "https://beonip.com/ai-patent.html",
+      "name": "AI 특허 전문 변리사 — AI · LLM 특허 출원의 쟁점과 비용",
+      "description": "AI·LLM 발명의 성립성과 기재요건, 학습데이터 개시 범위, 발명자 적격, 공개 후 출원, 관납료를 법령과 판결 근거로 정리한 안내.",
+      "isPartOf": { "@id": "https://beonip.com/#website" },
+      "about": { "@id": "https://beonip.com/#organization" },
+      "mentions": [
+        { "@id": "https://beonip.com/#park-hyeonseo" },
+        { "@id": "https://beonip.com/#kim-byunggyu" }
+      ],
+      "inLanguage": "ko",
+      "dateModified": "2026-12-09",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "AI 특허 출원 비용은 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "특허청(지식재산처)에 납부하는 관납료는 「특허료 등의 징수규칙」에 금액이 정해진 법정 수수료로, 어느 특허사무소를 통하든 같습니다. 전자출원·국어 기준으로 출원료 46,000원, 심사청구료 166,000원에 청구항 1항마다 51,000원이 가산되고, 우선심사 신청료는 매 건 200,000원, 설정등록료(1~3년분)는 39,000원에 청구항 1항마다 36,000원이 가산됩니다. 개인·중소기업 등은 출원료·심사청구료·최초 3년분 특허료에 대해 감면 대상이 될 수 있으며 감면율은 대상 구분에 따라 다릅니다. 대리인 수수료는 청구항 구조, 명세서 분량, 도면 수, 선행기술조사 범위, 우선심사 신청 여부, 해외출원 연계 여부에 따라 산정됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "LLM을 이용한 서비스도 특허가 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "범용 모델을 호출한다는 사실만으로는 부족합니다. 어떤 입력을 어떤 구조로 가공해 모델에 넣고, 출력을 어떤 기준으로 검증·보정해 서비스 동작으로 연결하는지가 청구항의 구성요소가 되어야 합니다. 모델 자체가 아니라 모델을 둘러싼 처리 구조에서 성립성과 진보성이 갈립니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AI 발명은 왜 거절이 많나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "크게 두 축입니다. 발명의 성립성 단계에서 구체적인 기술적 수단 없이 아이디어만 기재된 것으로 판단되는 경우, 그리고 기재요건 단계에서 학습데이터·학습 과정·효과의 근거가 충분히 개시되지 않아 당업자가 발명을 실시할 수 없다고 판단되는 경우입니다. 진보성은 그 다음 문제입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "학습데이터를 명세서에 전부 써야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "전부 기재할 필요는 없습니다. 다만 당업자가 발명을 실시할 수 있을 정도로 데이터의 종류, 전처리 방식, 학습 조건은 개시되어야 합니다. 개시 범위를 넓히면 기재요건은 안정되고 영업비밀은 그만큼 공개됩니다. 이 교환관계를 출원 전에 정해야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "서비스를 이미 공개했는데 지금 출원해도 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "특허법 제30조의 공지예외주장을 활용할 수 있습니다. 공지된 날부터 12개월 이내에 출원하고, 출원서에 그 취지를 적고, 이를 증명할 수 있는 서류를 출원일부터 30일 이내에 제출하는 것이 원칙입니다. 보완수수료를 납부하면 보정할 수 있는 기간이나 특허결정 등본을 송달받은 날부터 3개월 이내에 해당 서류를 제출할 수도 있습니다. 다만 12개월이라는 기간 자체는 되살릴 수 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AI가 만든 발명의 발명자는 누구인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "현행 실무에서 발명자는 자연인입니다. AI를 발명자로 기재한 특허출원에 대한 특허청의 무효처분을 두고 다툰 사건에서, 서울행정법원은 2023년 6월 30일 특허법상 발명자는 자연인을 의미한다는 이유로 출원인의 청구를 기각했고(2022구합89524), 서울고등법원도 2024년 5월 16일 항소를 기각해 1심 판단을 유지했습니다. 따라서 AI를 도구로 사용해 사람이 발명한 경우 그 사람이 발명자가 되며, 공동연구나 외주 개발이 섞인 경우에는 발명자와 출원인을 출원 전에 확정해야 합니다."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://beonip.com/ai-patent.html#service",
+      "name": "AI · 소프트웨어 특허 출원 대리",
+      "serviceType": "AI 특허 출원 및 권리화",
+      "provider": { "@id": "https://beonip.com/#organization" },
+      "areaServed": { "@type": "Country", "name": "대한민국" },
+      "audience": { "@type": "BusinessAudience", "name": "AI·소프트웨어 기업 및 창업기업" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://beonip.com/ai-patent.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "비온 특허법률사무소", "item": "https://beonip.com/" },
+        { "@type": "ListItem", "position": 2, "name": "AI 특허 출원" }
+      ]
+    }
+  ]
+}
+</script>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZBDP1D93YX"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag("js",new Date());gtag("config","G-ZBDP1D93YX");
+</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="masthead">
+  <div class="eyebrow">
+    <div class="logo-text"><span class="be">Be</span><span class="on">ON</span></div>
+    <div class="eyebrow-text">PRACTICE &nbsp;|&nbsp; AI · 소프트웨어</div>
+  </div>
+  <h1>AI 특허 전문 변리사<br>AI · LLM 특허 출원의 쟁점과 비용</h1>
+  <p class="deck">AI를 썼다는 사실 자체는 출원의 근거가 되지 않습니다. 기존 방식과 비교해 무엇을 바꿨는지, 그 내용을 명세서만으로 재현할 수 있는지, 그리고 공개 시점을 놓치지 않았는지에서 결과가 갈립니다.</p>
+  <div class="byline"><strong>비온 특허법률사무소</strong> &nbsp;·&nbsp; 담당 <a href="/park-hyeonseo.html">박현서 변리사</a></div>
+</header>
+
+<main>
+
+<h2 id="patentable">AI 발명은 어떤 조건에서 특허가 되나요?</h2>
+<p>AI 발명의 거절은 대부분 두 단계에서 발생합니다. 하나는 <strong>발명의 성립성</strong>으로, 구체적인 기술적 수단 없이 아이디어만 적힌 것으로 판단되는 경우입니다. 다른 하나는 <strong>기재요건</strong>으로, 학습데이터와 학습 과정, 효과의 근거가 충분히 적히지 않아 당업자가 발명을 실시할 수 없다고 판단되는 경우입니다. 진보성은 그 다음 문제입니다.</p>
+<p>따라서 출원 설계의 출발점은 "우리가 AI를 쓴다"가 아니라 <strong>"기존 방식 대비 무엇을 바꿨고, 그 변경을 어떤 구성요소로 특정할 수 있는가"</strong>입니다.</p>
+
+<h2 id="llm">LLM을 쓴 서비스도 특허가 되나요?</h2>
+<p>범용 모델을 호출한다는 사실만으로는 부족합니다. 어떤 입력을 어떤 구조로 가공해 모델에 넣고, 출력을 어떤 기준으로 검증·보정해 서비스 동작으로 연결하는지가 청구항의 구성요소가 되어야 합니다. 모델 자체가 아니라 <strong>모델을 둘러싼 처리 구조</strong>에서 성립성과 진보성이 갈립니다.</p>
+<p>실무에서 자주 쓰이는 축은 다음과 같습니다.</p>
+<ul>
+  <li>입력 가공 — 어떤 정보를 어떤 형식과 순서로 구성해 모델에 전달하는지</li>
+  <li>출력 검증 — 모델 출력을 어떤 기준으로 판정하고, 불합격 시 무엇을 다시 수행하는지</li>
+  <li>외부 자원 연동 — 검색·데이터베이스·도구 호출을 어떤 조건에서 어떤 순서로 수행하는지</li>
+  <li>상태 관리 — 세션·이력·권한을 어떻게 구분해 유지하고 갱신하는지</li>
+</ul>
+
+<h2 id="data">학습데이터는 어디까지 공개해야 하나요?</h2>
+<p>전부 기재할 필요는 없습니다. 다만 당업자가 발명을 실시할 수 있을 정도로 <strong>데이터의 종류, 전처리 방식, 학습 조건</strong>은 개시되어야 합니다.</p>
+<p>여기에는 교환관계가 있습니다. 개시 범위를 넓히면 기재요건은 안정되고, 그만큼 영업비밀이 공개됩니다. 반대로 좁히면 비밀은 지켜지지만 기재요건에서 다툼이 생깁니다. <strong>이 선을 출원 전에 정해야 하고, 출원 후에는 넓힐 수 없습니다.</strong></p>
+
+<h2 id="cost">비용은 얼마나 드나요?</h2>
+<p>특허 비용은 두 갈래입니다. <strong>관납료</strong>는 특허청(지식재산처)에 납부하는 법정 수수료로 「특허료 등의 징수규칙」에 금액이 정해져 있어, 어느 특허사무소를 통하든 같습니다. 비교 대상이 아닙니다. <strong>대리인 수수료</strong>는 사무소마다 다르고 발명의 내용과 업무범위에 따라 산정됩니다.</p>
+
+<h3>관납료 (전자출원 · 국어 기준)</h3>
+<table class="fee">
+<thead><tr><th>절차</th><th>금액</th></tr></thead>
+<tbody>
+<tr><td>특허출원료</td><td>46,000원</td></tr>
+<tr><td>심사청구료</td><td>166,000원 + 청구항 1항마다 51,000원</td></tr>
+<tr><td>우선심사 신청료</td><td>매 건 200,000원 (청구항 수와 무관)</td></tr>
+<tr><td>설정등록료 (1~3년분)</td><td>39,000원 + 청구항 1항마다 36,000원</td></tr>
+<tr><td>재심사청구료</td><td>100,000원 + 청구항 1항마다 10,000원</td></tr>
+<tr><td>거절결정 불복심판 청구료</td><td>150,000원 + 청구항 1항마다 15,000원</td></tr>
+</tbody>
+</table>
+<p class="src">근거: 「특허료 등의 징수규칙」. 2026년 12월 기준. 관납료는 고시 개정으로 변동될 수 있으므로, 출원 시점에 특허로(patent.go.kr) 수수료정보안내에서 확인하시기 바랍니다.</p>
+
+<h3>청구항 수가 관납료를 결정합니다</h3>
+<p>표에서 눈에 띄는 것은 <strong>청구항당 가산</strong>입니다. 심사청구료는 청구항 1항마다 51,000원, 설정등록료는 1~3년분 합계로 청구항 1항마다 36,000원이 붙습니다. 청구항이 10개라면 심사청구료만 기본료 위에 51만 원이 더 올라갑니다. 청구항을 넓게 가져갈지 좁게 가져갈지는 권리범위뿐 아니라 비용에서도 갈립니다.</p>
+
+<h3>개인 · 중소기업 감면</h3>
+<p>출원료, 심사청구료, 최초 3년분 특허료는 개인·중소기업 등에 대해 감면이 적용됩니다. 감면율은 대상 구분에 따라 다르므로 출원 시점 기준으로 확인이 필요합니다.</p>
+
+<h3>대리인 수수료는 무엇으로 달라지나요</h3>
+<ul>
+  <li><strong>청구항 구조</strong> — 독립항 수와 종속항 전개 방식</li>
+  <li><strong>명세서 분량</strong> — AI·소프트웨어 발명은 실시예와 데이터 흐름 설명이 길어집니다</li>
+  <li><strong>도면 수</strong> — 블록도·순서도·신경망 구조도</li>
+  <li><strong>선행기술조사 범위</strong> — 국내 한정인지 해외 문헌까지인지</li>
+  <li><strong>우선심사 여부</strong> — 신청 사유 소명 서류 작성이 추가됩니다</li>
+  <li><strong>해외출원 연계</strong> — PCT·개별국 진입을 전제로 명세서를 설계하는지</li>
+</ul>
+<p>비온은 검토 후 업무범위와 비용을 함께 안내합니다.</p>
+
+<h2 id="disclosed">서비스를 이미 공개했는데 지금 출원해도 되나요?</h2>
+<p>공개 시점에 따라 달라집니다. 본인이 먼저 공개한 자료는 본인 출원의 선행기술이 될 수 있는데, 이를 구제하는 제도가 <strong>공지예외주장(특허법 제30조)</strong>입니다.</p>
+<ul>
+  <li><strong>공지된 날부터 12개월 이내</strong>에 특허출원을 할 것</li>
+  <li>출원서에 제30조를 적용받으려는 <strong>취지를 기재</strong>할 것</li>
+  <li>이를 증명할 수 있는 서류를 <strong>출원일부터 30일 이내</strong>에 제출할 것 (출원과 동시 제출 가능)</li>
+</ul>
+<p>증명서류 제출기한을 놓친 경우에는 보완수수료를 납부하고 보정할 수 있는 기간, 또는 특허결정·특허거절결정취소심결 등본을 송달받은 날부터 3개월 이내의 기간에 해당 서류를 제출할 수 있습니다(제30조 제3항). 다만 <strong>12개월이라는 기간 자체는 되살릴 수 없습니다.</strong></p>
+<p>적용 대상이 되는 공개의 형태는 넓습니다. 논문·포스터·학회 발표, 오픈소스 플랫폼의 소스 코드 공개, 영상 플랫폼의 기술 소개, 개인 SNS 업로드, 크라우드펀딩 페이지 공개가 모두 포함될 수 있습니다. <strong>공개 사실과 정확한 날짜를 먼저 정리해 주시면</strong> 적용 가능 여부와 남은 기간을 확인해 드립니다.</p>
+
+<h2 id="inventor">AI 발명의 발명자는 누구인가요?</h2>
+<p>현행 실무에서 발명자는 <strong>자연인</strong>입니다. AI를 발명자로 기재한 특허출원에 대해 특허청이 무효처분을 하자 출원인이 이를 다툰 사건에서, 서울행정법원은 2023년 6월 30일 특허법상 발명자는 자연인을 의미한다는 이유로 청구를 기각했고(2022구합89524), 서울고등법원도 2024년 5월 16일 항소를 기각해 1심 판단을 유지했습니다.</p>
+<p>따라서 AI를 도구로 사용해 사람이 발명한 경우 그 사람이 발명자가 됩니다. 실무에서 문제가 되는 것은 <strong>기여의 실질을 어떻게 특정하는가</strong>입니다. 공동연구, 외주 개발, 프리랜서 참여가 섞여 있으면 발명자와 출원인을 출원 전에 확정해 두어야 합니다. 등록 후에 다투면 권리 자체가 흔들립니다.</p>
+
+<h2 id="secret">특허로 낼까요, 영업비밀로 둘까요?</h2>
+<p>판단 기준은 <strong>외부에서 침해를 확인할 수 있는지</strong>입니다.</p>
+<p>경쟁사의 닫힌 서버 안에서만 동작하는 알고리즘은 등록을 받아도 침해 입증이 어렵습니다. 반대로 사용자 단말의 동작, 하드웨어 제어, 외부로 드러나는 입출력 형태로 특정할 수 있다면 특허가 유효한 수단이 됩니다. 핵심 가중치나 데이터 구성처럼 밖에서 확인할 수 없고 공개하면 그대로 모방되는 것은 영업비밀로 두는 쪽이 합리적일 수 있습니다.</p>
+<p>실무에서는 하나를 고르는 것이 아니라, <strong>같은 기술 안에서 특허로 낼 부분과 비밀로 둘 부분을 나누는</strong> 작업이 됩니다.</p>
+
+<h2 id="choose">AI 특허 전문 변리사는 어떻게 고르나요?</h2>
+<ol class="checklist">
+<li><strong>명세서를 변리사가 직접 쓰는지.</strong> AI 발명의 핵심은 학습·추론 과정을 청구항의 구성요소로 환원하는 설계입니다. 이 설계를 누가 하는지 물어보십시오.</li>
+<li><strong>해당 분야 중간사건을 대응한 이력이 있는지.</strong> AI 발명은 출원보다 거절이유 대응에서 갈립니다. 성립성·기재요건 거절을 실제로 극복한 경험을 확인하십시오.</li>
+<li><strong>기술 분야가 맞는지.</strong> 같은 AI라도 비전, 자연어, 추천, 제어는 심사 쟁점이 다릅니다.</li>
+<li><strong>공개 이력을 먼저 묻는지.</strong> 논문·데모·펀딩 페이지로 이미 공개됐는지 확인하지 않고 출원을 진행하면 자기공지로 거절될 수 있습니다.</li>
+<li><strong>학습데이터 개시 범위를 설명하는지.</strong> 기재요건과 영업비밀은 교환관계입니다. 어디까지 쓰고 어디를 뺄지 설명할 수 있어야 합니다.</li>
+<li><strong>비용 구조를 분해해서 설명하는지.</strong> 총액만 말하는 곳보다 관납료와 대리인 수수료를 구분하고 무엇 때문에 금액이 달라지는지 설명하는 곳이 낫습니다.</li>
+<li><strong>해외출원을 전제로 설계하는지.</strong> 국내 청구항을 그대로 번역하면 미국·유럽에서 적격성 요건에 걸리는 경우가 있습니다.</li>
+<li><strong>연락이 닿는지.</strong> 출원 후 심사까지 상당한 기간이 걸립니다. 그동안 담당자가 바뀌지 않는 구조인지 확인하십시오.</li>
+</ol>
+
+<h2 id="how">비온은 이렇게 진행합니다</h2>
+<ol class="steps">
+<li><strong>공개 이력 확인.</strong> 논문·발표·데모·펀딩 페이지 공개 여부와 날짜를 먼저 정리합니다. 남은 기간이 전략을 결정합니다.</li>
+<li><strong>바꾼 지점 특정.</strong> 데이터·전처리·모델 구조·출력 활용 중 무엇을 바꿨는지 나눕니다.</li>
+<li><strong>개시 범위 결정.</strong> 기재요건을 채울 최소 개시 범위와 비밀로 둘 범위의 선을 정합니다.</li>
+<li><strong>청구항 설계.</strong> 침해 확인이 가능한 형태로 독립항을 구성하고, 청구항 수와 관납료를 함께 계산합니다.</li>
+<li><strong>출원 및 중간사건.</strong> 담당 변리사가 명세서 작성부터 거절이유 대응까지 직접 수행합니다.</li>
+</ol>
+
+<h2 id="faq" class="faq">자주 묻는 질문</h2>
+<div class="faq">
+<h3>AI 특허 출원 비용은 얼마인가요?</h3>
+<p>관납료는 법정 수수료로 어느 사무소를 통하든 같습니다. 금액은 <a href="#cost">위 비용 항목</a>에 정리해 두었습니다. 대리인 수수료는 청구항 구조, 명세서 분량, 도면 수, 선행기술조사 범위, 우선심사 및 해외출원 연계 여부에 따라 산정되며 검토 후 안내드립니다.</p>
+<h3>LLM을 이용한 서비스도 특허가 되나요?</h3>
+<p>범용 모델을 호출한다는 사실만으로는 부족합니다. 입력 가공, 출력 검증, 외부 자원 연동, 상태 관리 중 무엇을 어떻게 설계했는지가 청구항의 구성요소가 되어야 합니다.</p>
+<h3>AI 발명은 왜 거절이 많나요?</h3>
+<p>성립성 단계에서 기술적 수단 없이 아이디어만 기재된 것으로 판단되는 경우, 그리고 기재요건 단계에서 학습데이터·학습 과정·효과의 근거가 부족해 당업자가 실시할 수 없다고 판단되는 경우입니다.</p>
+<h3>학습데이터를 명세서에 전부 써야 하나요?</h3>
+<p>전부 쓸 필요는 없지만, 당업자가 실시할 수 있을 정도의 데이터 종류·전처리 방식·학습 조건은 개시되어야 합니다. 개시 범위와 영업비밀은 교환관계이고, 출원 후에는 넓힐 수 없습니다.</p>
+<h3>서비스를 이미 공개했는데 지금 출원해도 되나요?</h3>
+<p>공지된 날부터 12개월 이내라면 공지예외주장(특허법 제30조)을 하면서 출원할 수 있습니다. 출원서에 취지를 적고 증명서류를 출원일부터 30일 이내에 제출하는 것이 원칙입니다. 12개월은 되살릴 수 없습니다.</p>
+<h3>AI가 만든 발명의 발명자는 누구인가요?</h3>
+<p>현행 실무에서 발명자는 자연인입니다. AI를 도구로 사용해 사람이 발명한 경우 그 사람이 발명자가 되며, 공동연구·외주가 섞인 경우 발명자와 출원인을 출원 전에 확정해야 합니다.</p>
+</div>
+
+<h2 id="refs">참고자료</h2>
+<ul>
+  <li>「특허법」 제30조 (공지 등이 되지 아니한 발명으로 보는 경우) — <a href="https://www.law.go.kr/" target="_blank" rel="noopener">국가법령정보센터</a></li>
+  <li>「특허료 등의 징수규칙」 — <a href="https://www.law.go.kr/" target="_blank" rel="noopener">국가법령정보센터</a></li>
+  <li>특허로 수수료정보안내 — <a href="https://www.patent.go.kr/" target="_blank" rel="noopener">patent.go.kr</a></li>
+  <li>서울행정법원 2023. 6. 30. 선고 2022구합89524 판결 (인공지능 발명자 표시 특허출원 무효처분 취소 청구)</li>
+  <li>서울고등법원 2024. 5. 16. 판결 (위 사건의 항소심, 항소 기각) — <a href="https://www.kipo.go.kr/" target="_blank" rel="noopener">특허청 보도자료</a></li>
+</ul>
+<p class="src">이 페이지는 일반적인 안내이며 개별 사안에 대한 법률 자문이 아닙니다. 구체적인 사안은 사실관계에 따라 결론이 달라질 수 있으므로 별도로 검토가 필요합니다.</p>
+
+<h2>관련 글</h2>
+<ul>
+  <li><a href="/ai-service-patent.html">AI를 적용했는데, 우리 서비스도 특허가 될까요?</a></li>
+  <li><a href="/patent-after-disclosure.html">와디즈 먼저 열었습니다, 특허는 늦은 걸까요?</a></li>
+  <li><a href="/outsourced-development-ownership.html">외주로 개발한 제품, 특허권은 누구 것일까요?</a></li>
+  <li><a href="/which-ip-right-to-choose.html">기술·외관·이름, 노하우는 무엇으로 지킬까요?</a></li>
+</ul>
+
+<div class="close">
+  <h3>AI 서비스의 출원을 검토 중이신가요?</h3>
+  <p><strong>어떤 문제를 푸는 기술인지, 기존 방식과 달라진 지점이 무엇인지, 공개나 배포 예정일이 있는지</strong>를 간략히 알려주시면, 확인 후 검토 가능한 방향과 업무범위·비용을 안내드립니다. 비온은 데이터·전처리·모델·출력 활용 중 출원할 대상을 나누고, 명세서에 어디까지 적을지와 출원 시점까지 함께 설계합니다.</p>
+  <div class="cta">
+    <a class="btn-primary" href="https://beonip.com/#contact" target="_top">상담 문의하기</a>
+    <a class="btn-ghost" href="tel:0269520304">02-6952-0304</a>
+    <a class="btn-ghost" href="mailto:mail@beonip.com">mail@beonip.com</a>
+  </div>
+</div>
+
+</main>
+</div>
+
+<script type="text/javascript" src="//wcs.naver.net/wcslog.js"></script>
+<script type="text/javascript">
+if(!wcs_add) var wcs_add={};
+wcs_add["wa"]="2507e15c836f840";
+if(window.wcs){wcs.inflow("beonip.com");wcs_do();}
+</script>
+</body>
+</html>
