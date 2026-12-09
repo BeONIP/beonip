@@ -453,3 +453,29 @@ p.src {
   opacity: .62;
   line-height: 1.75;
 }
+
+/* ======================================================
+   .series 의 ul 변형 — 번호를 .no 로 직접 지정하는 형태
+   (기본 .series 는 ol + counter)
+   ====================================================== */
+
+.series ul {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+}
+.series li::before { content: none; }
+.series li { padding-left: 34px; }
+.series li .no {
+  position: absolute;
+  left: 0;
+  font-family: var(--mont);
+  font-weight: 700;
+  font-size: 12.5px;
+  color: var(--accent);
+}
+.series li a {
+  color: inherit;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 3px;
+}
