@@ -479,3 +479,24 @@ p.src {
   text-decoration-color: var(--accent);
   text-underline-offset: 3px;
 }
+
+/* FAQ 블록 — 문답 한 쌍마다 구분선. faq.html, fees.html, spec-review.html, 분야별 페이지 공용 */
+.faq { margin: 26px 0; }
+.faq h3 {
+  margin: 0;
+  padding: 24px 0 10px;
+  border-top: 1px solid var(--line);
+  font-size: 16.5px;
+  color: var(--navy-deep);
+}
+.faq h3::before {
+  content: 'Q';
+  font-family: var(--mont);
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--accent);
+  margin-right: 9px;
+  vertical-align: 2px;
+}
+.faq p { margin: 0 0 20px; }
+.faq p:last-of-type { margin-bottom: 0; }
