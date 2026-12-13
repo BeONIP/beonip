@@ -9,6 +9,7 @@
   gtag('js', new Date());
   gtag('config', 'G-ZBDP1D93YX');
 </script>
+<script src="/track.js" defer></script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="color-scheme" content="light only" />
@@ -1250,6 +1251,7 @@ footer .fmeta a:hover{color:var(--ivory)}
       .then(function(){
         f.reset();
         show('ok', '접수되었습니다. 영업일 기준 24시간 이내에 회신드리겠습니다.');
+        if (window.beonTrack) window.beonTrack('contact_form_submit', { method: 'form', topic: String(fd.get('topic') || '') });
       })
       .catch(function(){
         show('err', '전송에 실패했습니다. 번거로우시겠지만 mail@beonip.com 으로 보내주시면 바로 확인하겠습니다.');
