@@ -11,7 +11,10 @@
 (function () {
   function send(name, params) {
     if (typeof window.gtag !== 'function') return;
-    try { window.gtag('event', name, params || {}); } catch (e) {}
+    var p = params || {};
+    // 점검용 방문(qa=1)은 내부 트래픽으로 표시해 GA4 필터에서 걸러지게 한다
+    if (window.__beonQA) p.traffic_type = 'internal';
+    try { window.gtag('event', name, p); } catch (e) {}
   }
 
   window.beonTrack = send;
