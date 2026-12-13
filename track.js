@@ -9,11 +9,17 @@
      contact_kakao_click  카카오톡 채널 클릭
    ───────────────────────────────────────────────────────────── */
 (function () {
+  function isQA() {
+    if (window.__beonQA) return true;
+    try { return localStorage.getItem('beon_qa') === '1'; } catch (e) { return false; }
+  }
+
   function send(name, params) {
     if (typeof window.gtag !== 'function') return;
     var p = params || {};
-    // 점검용 방문(qa=1)은 내부 트래픽으로 표시해 GA4 필터에서 걸러지게 한다
-    if (window.__beonQA) p.traffic_type = 'internal';
+    // 점검용 방문(qa=1)은 내부 트래픽으로 표시해 GA4 필터에서 걸러지게 한다.
+    // 홈 밖의 페이지에는 qa 플래그 로직이 없으므로 여기서 직접 읽는다.
+    if (window.__beonQA || isQA()) p.traffic_type = 'internal';
     try { window.gtag('event', name, p); } catch (e) {}
   }
 
