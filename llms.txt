@@ -10,7 +10,7 @@
 - 전화: 02-6952-0304
 - 메일: mail@beonip.com
 - 웹: https://beonip.com/ (한국어) · https://beonip.com/en/ (English) · https://beonip.com/jp/ (日本語)
-- 최종 업데이트: 2026-12-11
+- 최종 업데이트: 2026-12-13
 
 ## 변리사
 
@@ -22,6 +22,7 @@
 - [AI 특허 출원](https://beonip.com/ai-patent.html) — AI·LLM 발명의 성립성·기재요건, 학습데이터 개시 범위, 발명자 적격, 공개 후 출원(특허법 제30조), 관납료.
 - [소프트웨어 특허 출원](https://beonip.com/software-patent.html) — 컴퓨터 관련 발명의 청구항 범주, 하드웨어 결합 요건, BM 발명의 성립성, 침해 입증 설계.
 - [핀테크 특허 출원](https://beonip.com/fintech-patent.html) — 결제·정산 구조, 금융 데이터 처리, 구간별 수행 주체 분리와 침해 입증.
+- [BMS 특허 출원](https://beonip.com/bms-patent.html) — 배터리 제어·진단 알고리즘, 추정 로직을 데이터 처리 순서로 환원한 청구항, 외부에서 측정되는 물리적 출력 확보, 제129조가 적용되지 않는 이유
 - [화장품 특허 출원](https://beonip.com/cosmetic-patent.html) — 조성물 수치 한정의 근거, 효과 입증 데이터, 건강기능식품, ODM 권리귀속.
 - [바이오 특허 출원](https://beonip.com/bio-patent.html) — 미생물 기탁(특허법 시행령 제2조), 서열목록(시행규칙 제21조의4), 항체·줄기세포 청구항 한정.
 - [명세서 검토](https://beonip.com/spec-review.html) — 출원인이 작성한 명세서 초안의 검토와 재작성 구분, 검토 항목, 검토 결과의 한계
