@@ -10,7 +10,7 @@
 - 전화: 02-6952-0304
 - 메일: mail@beonip.com
 - 웹: https://beonip.com/ (한국어) · https://beonip.com/en/ (English) · https://beonip.com/jp/ (日本語)
-- 최종 업데이트: 2026-12-13
+- 최종 업데이트: 2026-12-14
 
 ## 변리사
 
@@ -36,6 +36,7 @@
 
 ## 칼럼
 
+- [외주로 개발한 AI 서비스, 특허권은 누구 것일까요?](https://beonip.com/ai-outsourcing-ownership.html) — 소스코드 양도와 특허를 받을 수 있는 권리의 구분, AI 서비스 외주의 공동발명 판단, 계약서 성과물 조항, 무권리자 출원 시 정당한 권리자 출원(특허법 제34조, 30일)
 - [내가 먼저 팔던 제품인데, 쿠팡 디자인권 침해 신고로 판매가 중단됐다면?](https://beonip.com/coupang-design-infringement.html) — 오픈마켓 디자인권 침해 신고 소명, 디자인일부심사등록 이의신청(디자인보호법 제68조), 자유실시디자인, 선사용에 따른 통상실시권(제100조)
 - [AI를 적용했는데, 우리 서비스도 특허가 될까요?](https://beonip.com/ai-service-patent.html) — AI 발명의 성립성·기재요건, 학습데이터 개시 범위, 발명자 적격
 - [화장품·건강기능식품 특허, 우리 제품의 어떤 부분을 출원할 수 있을까요?](https://beonip.com/cosmetic-supplement-patent.html)
