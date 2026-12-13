@@ -2,7 +2,7 @@
    비온 특허법률사무소 — IP 칼럼 공통 스타일
    column.css
 
-   칼럼 HTML 7편이 공유합니다. 여기를 고치면 전편에 반영됩니다.
+   칼럼 HTML 10편이 공유합니다. 여기를 고치면 전편에 반영됩니다.
    새 칼럼을 만들 때는 <head>에 아래 한 줄만 넣으면 됩니다.
 
      <link rel="stylesheet" href="/column.css">
@@ -63,6 +63,8 @@ body {
   }
 .logo-text {
     font-family: var(--sans);
+    text-decoration: none;
+    color: inherit;
     font-size: 16px;
     font-weight: 800;
     letter-spacing: 0;
