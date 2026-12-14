@@ -1274,52 +1274,6 @@ menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.class
 const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
-
-
-    pager.innerHTML = '';
-
-    const prev = document.createElement('button');
-    prev.type='button'; prev.className='pg-edge'; prev.textContent='‹';
-    prev.setAttribute('aria-label','이전 페이지');
-    prev.disabled = current === 1;
-    prev.addEventListener('click',()=>go(current-1));
-    pager.appendChild(prev);
-
-    for(let n=1; n<=pages; n++){
-      const b = document.createElement('button');
-      b.type='button'; b.textContent = n;
-      b.setAttribute('aria-label', n + '페이지');
-      if(n === current) b.setAttribute('aria-current','true');
-      b.addEventListener('click',()=>go(n));
-      pager.appendChild(b);
-    }
-
-    const next = document.createElement('button');
-    next.type='button'; next.className='pg-edge'; next.textContent='›';
-    next.setAttribute('aria-label','다음 페이지');
-    next.disabled = current === pages;
-    next.addEventListener('click',()=>go(current+1));
-    pager.appendChild(next);
-
-    const count = document.createElement('span');
-    count.className='pg-count';
-    count.textContent = '전체 ' + items.length + '편';
-    pager.appendChild(count);
-  }
-
-  function go(n){
-    if(n < 1 || n > pages || n === current) return;
-    current = n;
-    render();
-    const head = document.querySelector('#column .section-head');
-    if(head) head.scrollIntoView({behavior:'smooth', block:'start'});
-  }
-
-  render();
-})();
-
-
-
 /* ── 칼럼 페이지네이션 ────────────────────────────────
    한 페이지 3편. 항목은 DOM에 그대로 두고 CSS로만 감추므로
    검색엔진은 전체 칼럼 링크를 계속 읽는다.
