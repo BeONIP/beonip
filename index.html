@@ -477,6 +477,23 @@ nav.links a:hover::after{width:100%}
 .pcard p{margin:0;color:var(--slate);font-size:.95rem;line-height:1.7}
 .pcard .tags{margin-top:.7rem;font-size:.8rem;color:var(--slate-soft);letter-spacing:.02em}
 
+  /* ---- 일본 출원 전담 블록 ---- */
+  .jp-desk{margin-top:1.6rem;background:var(--ivory-lift);
+    border:1px solid var(--hair);border-left:3px solid var(--navy);
+    padding:clamp(1.8rem,3.5vw,2.6rem);display:flex;flex-direction:column;gap:.85rem}
+  .jp-head{display:flex;align-items:baseline;gap:.75rem;flex-wrap:wrap;margin-bottom:.15rem}
+  .jp-tag{font-family:var(--sans);font-size:.72rem;letter-spacing:.14em;color:var(--navy);
+    border:1px solid var(--hair);padding:.24rem .6rem;white-space:nowrap}
+  .jp-desk h3{font-family:var(--serif-kr);font-weight:500;
+    font-size:clamp(1.12rem,2.3vw,1.4rem);line-height:1.5;color:var(--navy-deep);margin:0}
+  .jp-desk p{margin:0;font-size:.95rem;line-height:1.78;color:var(--slate)}
+  .jp-desk strong{color:var(--navy-deep);font-weight:600}
+  .jp-by{margin-top:.45rem;padding-top:.9rem;border-top:1px solid var(--hair);
+    font-family:var(--sans);font-size:.84rem;letter-spacing:.01em;color:var(--slate-soft)}
+  .jp-by a{color:var(--navy);text-decoration:none;font-weight:600;
+    border-bottom:1px solid var(--hair)}
+  .jp-by a:hover{border-color:var(--navy)}
+
 /* ---- process (a real ordered sequence -> numbered) ---- */
 .process{background:var(--navy);color:var(--ivory)}
 .process .section-head h2{color:var(--ivory)}
@@ -803,6 +820,17 @@ footer .fmeta a:hover{color:var(--ivory)}
         <p>정부 지원 과제를 돕고, 특허 분석과 관련한 다양한 자문을 제공합니다.</p>
         <div class="tags">정부 지원 과제 · 특허 분석 · 자문</div>
       </div>
+    </div>
+
+    <div class="jp-desk reveal">
+      <div class="jp-head">
+        <span class="jp-tag">일본 출원</span>
+        <h3>번역을 외부에 맡기지 않고 직접 봅니다</h3>
+      </div>
+      <p>일본 출원은 명세서를 일본어로 옮기는 순간부터 권리범위가 정해집니다. 번역을 외부에 넘기면 기술을 모르는 사람이 고른 단어가 그대로 청구항이 됩니다. 구성요소를 「〜部」로 쓸지 「〜手段」으로 쓸지, 한정 표현을 어디에 둘지에 따라 이후 해석이 달라질 수 있습니다.</p>
+      <p>비온은 <strong>일본에서 학부와 대학원을 마친 변리사가 번역과 검수를 직접</strong> 맡습니다. 기술 내용을 이해한 사람이 용어를 고르기 때문에, 옮기는 과정에서 권리범위가 깎이지 않습니다.</p>
+      <p><strong>현지 대리인과도 일본어로 직접 소통합니다.</strong> 거절이유통지(拒絶理由通知)와 인용문헌을 원문으로 읽고 대응 방향을 정한 뒤 지시를 보냅니다. 영어를 한 번 더 거치면서 의도가 흐려지는 일이 없습니다.</p>
+      <div class="jp-by">담당 <a href="/kim-byunggyu.html">김병규 변리사</a> &nbsp;·&nbsp; 도쿄대학 대학원 정보생명과학 석사 · 도쿄농공대학 생명공학과 학사</div>
     </div>
   </div>
 </section>
