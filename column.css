@@ -422,6 +422,7 @@ tbody td:first-child {
     h1 { font-size: 24px; }
     h2 { font-size: 18.5px; }
     table { font-size: 13px; }
+    thead th, tbody td { padding-left: 8px; padding-right: 8px; }
     tbody td:first-child { white-space: normal; }
   }
 
