@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>비온 특허법률사무소 IP 칼럼</title>
+  <link>https://beonip.com/</link>
+  <description>특허·상표·디자인 실무에서 마주한 이야기를 비온 특허법률사무소가 직접 씁니다. 출원과 중간사건, 권리 귀속, 해외출원, 표시·광고까지.</description>
+  <language>ko</language>
+  <copyright>비온 특허법률사무소</copyright>
+  <lastBuildDate>Fri, 25 Dec 2026 14:53:00 +0000</lastBuildDate>
+  <generator>beonip.com</generator>
+  <atom:link href="https://beonip.com/rss.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>해외 진출 계획이 있다면, PCT 출원은 언제 하고 비용은 얼마나 드나요?</title>
+    <link>https://beonip.com/pct-overseas-filing.html</link>
+    <guid isPermaLink="true">https://beonip.com/pct-overseas-filing.html</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <description>PCT는 여러 나라 특허를 한 번에 주는 제도가 아니라 나라를 고를 시간을 버는 절차입니다. 12개월 기한과 국내단계 진입 기한, 비용이 드는 두 시점을 정리했습니다.</description>
+  </item>
+  <item>
+    <title>화장품 상세페이지에 ‘특허받은 성분’, 써도 될까요?</title>
+    <link>https://beonip.com/cosmetic-patent-marking.html</link>
+    <guid isPermaLink="true">https://beonip.com/cosmetic-patent-marking.html</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <description>소멸한 특허를 유효한 것처럼 적은 사례가 적발 건수의 대부분이었습니다. 권리 상태와 청구항, 완제품까지의 적용 범위를 나누어 확인해야 합니다.</description>
+  </item>
+  <item>
+    <title>상표 의견제출통지서를 받았다면, 브랜드명부터 바꿔야 할까요?</title>
+    <link>https://beonip.com/trademark-office-action.html</link>
+    <guid isPermaLink="true">https://beonip.com/trademark-office-action.html</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    <description>거절이 확정된 것이 아닙니다. 제출기한과 거절이유, 인용상표의 현황을 먼저 확인하고 등록 가능성과 사용 위험을 나누어 판단해야 합니다.</description>
+  </item>
+  <item>
+    <title>외주로 개발한 AI 서비스, 특허권은 누구 것일까요?</title>
+    <link>https://beonip.com/ai-outsourcing-ownership.html</link>
+    <guid isPermaLink="true">https://beonip.com/ai-outsourcing-ownership.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <description>소스코드를 전부 넘겨받아도 특허를 받을 수 있는 권리까지 따라오지는 않습니다. 계약서의 성과물 조항에 무엇이 적혀 있는지가 갈림길입니다.</description>
+  </item>
+  <item>
+    <title>내가 먼저 팔던 제품인데, 쿠팡 디자인권 침해 신고로 판매가 중단됐다면?</title>
+    <link>https://beonip.com/coupang-design-infringement.html</link>
+    <guid isPermaLink="true">https://beonip.com/coupang-design-infringement.html</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <description>먼저 팔았다는 말만으로는 소명이 풀리지 않습니다. 소명 마감일과 등록정보, 이의신청 기한을 함께 확인하는 것이 출발점입니다.</description>
+  </item>
+  <item>
+    <title>AI를 적용했는데, 우리 서비스도 특허가 될까요?</title>
+    <link>https://beonip.com/ai-service-patent.html</link>
+    <guid isPermaLink="true">https://beonip.com/ai-service-patent.html</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <description>AI를 썼다는 사실 자체는 출원의 근거가 되지 않습니다. 학습데이터와 전처리, 모델 구조, 출력의 활용 중 무엇을 바꿨는지가 갈림길입니다.</description>
+  </item>
+  <item>
+    <title>화장품·건강기능식품 특허, 우리 제품의 어떤 부분을 출원할 수 있을까요?</title>
+    <link>https://beonip.com/cosmetic-supplement-patent.html</link>
+    <guid isPermaLink="true">https://beonip.com/cosmetic-supplement-patent.html</guid>
+    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    <description>새 원료를 발견해야만 특허가 되는 것은 아닙니다. 원료 조합과 배합비, 제형, 제조공정, 새로운 용도까지 — 무엇을 바꿨고 그 결과 무엇이 달라졌는지가 출발점입니다.</description>
+  </item>
+  <item>
+    <title>ODM 제품인데도 우리 회사 특허를 만들 수 있을까요?</title>
+    <link>https://beonip.com/odm-product-patent.html</link>
+    <guid isPermaLink="true">https://beonip.com/odm-product-patent.html</guid>
+    <pubDate>Thu, 27 Aug 2026 00:00:00 +0000</pubDate>
+    <description>자체 공장이나 연구소가 없어도 특허는 가능합니다. 완성된 제품을 들고 오는 것보다, 제품을 기획할 때부터 준비하는 편이 결과가 다릅니다.</description>
+  </item>
+  <item>
+    <title>외주로 개발한 제품, 특허권은 누구 것일까요?</title>
+    <link>https://beonip.com/outsourced-development-ownership.html</link>
+    <guid isPermaLink="true">https://beonip.com/outsourced-development-ownership.html</guid>
+    <pubDate>Thu, 27 Aug 2026 00:00:00 +0000</pubDate>
+    <description>개발비를 지급했다고 특허·저작권이 자동으로 이전되지는 않습니다. 창작자부터 발주사까지 권리 승계의 연결고리를 확인해야 합니다.</description>
+  </item>
+  <item>
+    <title>기술·외관·이름, 노하우는 무엇으로 지킬까요?</title>
+    <link>https://beonip.com/which-ip-right-to-choose.html</link>
+    <guid isPermaLink="true">https://beonip.com/which-ip-right-to-choose.html</guid>
+    <pubDate>Mon, 10 Aug 2026 00:00:00 +0000</pubDate>
+    <description>하나의 제품 안에서도 경쟁력이 생기는 지점은 다릅니다. 보호대상을 나누어야 특허·디자인·상표·영업비밀의 역할이 선명해집니다.</description>
+  </item>
+  <item>
+    <title>특허 한 건이면 충분할까요?</title>
+    <link>https://beonip.com/how-many-patents-needed.html</link>
+    <guid isPermaLink="true">https://beonip.com/how-many-patents-needed.html</guid>
+    <pubDate>Mon, 10 Aug 2026 00:00:00 +0000</pubDate>
+    <description>출원 건수보다 먼저, 최초 명세서와 청구범위에 핵심 기술과 예상 가능한 회피 경로를 제대로 담아야 합니다.</description>
+  </item>
+  <item>
+    <title>특허가 없으면 지원조차 못 한다고요?</title>
+    <link>https://beonip.com/patent-for-government-support.html</link>
+    <guid isPermaLink="true">https://beonip.com/patent-for-government-support.html</guid>
+    <pubDate>Fri, 07 Aug 2026 00:00:00 +0000</pubDate>
+    <description>모든 지원사업에 특허가 필요한 것은 아닙니다. 다만 등록특허가 신청자격이 되거나, IP담보대출·공공조달의 출발점이 되는 사업은 분명히 있습니다.</description>
+  </item>
+  <item>
+    <title>간판부터 달고 명함부터 파셨나요? 브랜드 확정 전 반드시 피해야 할 착각</title>
+    <link>https://beonip.com/trademark-before-branding.html</link>
+    <guid isPermaLink="true">https://beonip.com/trademark-before-branding.html</guid>
+    <pubDate>Wed, 22 Jul 2026 00:00:00 +0000</pubDate>
+    <description>회사명이나 서비스명을 정했다고 상표권까지 확보되는 것은 아닙니다. 디자인과 마케팅에 돈을 쓰기 전 먼저 확인해야 할 사항을 정리했습니다.</description>
+  </item>
+  <item>
+    <title>와디즈 먼저 열었습니다, 특허는 늦은 걸까요?</title>
+    <link>https://beonip.com/patent-after-disclosure.html</link>
+    <guid isPermaLink="true">https://beonip.com/patent-after-disclosure.html</guid>
+    <pubDate>Wed, 22 Jul 2026 00:00:00 +0000</pubDate>
+    <description>이미 공개한 기술도 특허가 될 수 있습니다. 다만 언제, 어디에, 어디까지 공개했는지에 따라 답이 달라집니다.</description>
+  </item>
+</channel>
+</rss>
