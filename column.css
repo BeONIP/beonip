@@ -370,6 +370,12 @@ tbody td:first-child {
     border-radius: 2px;
     margin-bottom: 14px;
   }
+.case-h {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 0 0 12px;
+  }
 .case p { margin-bottom: 12px; }
 .case p:last-child { margin-bottom: 0; }
 .case-take {
